@@ -794,6 +794,18 @@
   footer .machine{margin-top:8px;font-size:12px;}
   footer .machine a{margin:0 6px;}
 
+  /* About: both paragraphs start on the same line, heading above on the left */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:56px;
+    grid-template-areas:"head ." "lede copy";align-items:baseline;}
+  .about-head{grid-area:head;}
+  .about-head h2{margin-bottom:30px;}
+  .about-grid .lede{grid-area:lede;}
+  .about-grid .body-copy{grid-area:copy;}
+  @media(max-width:820px){
+    .about-grid{grid-template-columns:1fr;grid-template-areas:"head" "lede" "copy";}
+    .about-grid .body-copy{margin-top:1.2em;}
+  }
+
 </style>
 </head>
 <body>
@@ -836,12 +848,12 @@
 
   <!-- ABOUT -->
   <section id="about">
-    <div class="wrap two-col reveal">
-      <div>
+    <div class="wrap about-grid reveal">
+      <div class="about-head">
         <div class="eyebrow">L'Appartement</div>
         <h2>De l'espace pour vivre et pour travailler</h2>
-        <p class="lede">Vivez dans le Kreis 3, l'un des quartiers les plus animés de Zurich. Tram, bus et train à 3 minutes de chez vous. Le shopping de Sihlcity à deux pas. L'Allmend Brunau offre de l'espace pour le sport et le grand air, et le lac est accessible à pied.</p>
       </div>
+      <p class="lede">Vivez dans le Kreis 3, l'un des quartiers les plus animés de Zurich. Tram, bus et train à 3 minutes de chez vous. Le shopping de Sihlcity à deux pas. L'Allmend Brunau offre de l'espace pour le sport et le grand air, et le lac est accessible à pied.</p>
       <div class="body-copy">
         <p>La lumière inonde les espaces séjour et repas, qui s'ouvrent tous deux sur la cuisine. Une porte coulissante donne sur la loggia, de sorte que la pièce se prolonge dehors par une chaude soirée. Trois chambres généreuses et deux salles de bain complètes offrent à une famille l'espace pour se détendre et pour recevoir confortablement amis et proches.</p>
       </div>

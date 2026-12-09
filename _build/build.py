@@ -243,12 +243,12 @@ def build_page(lang):
 
   <!-- ABOUT -->
   <section id="about">
-    <div class="wrap two-col reveal">
-      <div>
+    <div class="wrap about-grid reveal">
+      <div class="about-head">
         <div class="eyebrow">{e(t["about_eyebrow"])}</div>
         <h2>{e(t["about_h"])}</h2>
-        <p class="lede">{e(t["about_lede"])}</p>
       </div>
+      <p class="lede">{e(t["about_lede"])}</p>
       <div class="body-copy">
         <p>{e(t["about_p1"])}</p>
       </div>

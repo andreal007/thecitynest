@@ -292,3 +292,15 @@
   .rent .avail{margin-top:6px;font-size:14px;color:var(--light-grey);letter-spacing:0.04em;}
   footer .machine{margin-top:8px;font-size:12px;}
   footer .machine a{margin:0 6px;}
+
+  /* About: both paragraphs start on the same line, heading above on the left */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:56px;
+    grid-template-areas:"head ." "lede copy";align-items:baseline;}
+  .about-head{grid-area:head;}
+  .about-head h2{margin-bottom:30px;}
+  .about-grid .lede{grid-area:lede;}
+  .about-grid .body-copy{grid-area:copy;}
+  @media(max-width:820px){
+    .about-grid{grid-template-columns:1fr;grid-template-areas:"head" "lede" "copy";}
+    .about-grid .body-copy{margin-top:1.2em;}
+  }
