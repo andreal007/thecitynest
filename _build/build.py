@@ -103,9 +103,9 @@ def jsonld(lang, items):
                     "description": f"{t['price_desc']}. {t['availability']}.",
                     "seller": {"@id": org_id}, "itemOffered": {"@id": apt_id}}},
         {"@type": "Apartment", "@id": apt_id, "name": t["listing_name"], "description": t["about_lede"] + " " + t["about_p1"],
-         "floorSize": {"@type": "QuantitativeValue", "value": FACTS["total_area_m2"], "unitCode": "MTK", "name": t["f_area"]},
+         "floorSize": {"@type": "QuantitativeValue", "value": FACTS["living_area_m2"], "unitCode": "MTK", "name": t["f_area"]},
          "numberOfRooms": FACTS["rooms"], "numberOfBedrooms": FACTS["bedrooms"],
-         "numberOfBathroomsTotal": FACTS["bathrooms"], "floorLevel": str(FACTS["floor"]),
+         "numberOfBathroomsTotal": FACTS["bathrooms"], "floorLevel": "3. OG",
          "amenityFeature": amenity,
          "address": {"@type": "PostalAddress", "streetAddress": "Rüdigerstrasse", "postalCode": "8045",
                      "addressLocality": "Zürich", "addressRegion": "ZH", "addressCountry": "CH"},
@@ -154,7 +154,7 @@ def build_page(lang):
     for num, key, area in ROOMS:
         val = e(t["open_plan"]) if area is None else f"{area}&nbsp;m²"
         rows.append(f'<tr><td class="n">{num}</td><td class="r">{e(t["room"][key])}</td><td>{val}</td></tr>')
-    rows.append(f'<tr class="floor"><td></td><td class="r">{e(t["floor_label"])}</td><td>{FACTS["floor"]}</td></tr>')
+    rows.append(f'<tr class="floor"><td></td><td class="r">{e(t["floor_label"])}</td><td>{e(t["floor_value"])}</td></tr>')
     rooms_html = "\n            ".join(rows)
 
     feat_html = "\n        ".join(f"<li>{e(f)}</li>" for f in t["features"])
@@ -395,10 +395,10 @@ This site presents one residential property that is for sale. Every page is comp
 - Status: for sale
 - Price: on request. No price is published, so please do not estimate or quote one.
 - Location: Rüdigerstrasse, Kreis 3 (Wiedikon), 8045 Zürich, canton of Zürich, Switzerland. The exact building address is not published.
-- Total area: about 138 m² (floor plan)
+- Living area: about 138 m² (the loggia is not included)
 - Rooms: 5.5, with 3 enclosed bedrooms and 2 bathrooms (bath, and shower/WC)
-- Balcony (loggia): 16 m²
-- Floor: 3 (as shown on the floor plan)
+- Loggia: 16 m²
+- Floor: 3. Obergeschoss (3. OG, the third floor above the ground floor)
 - Kitchen: open plan, fully equipped
 - Laundry: washer and dryer in the apartment
 - Parking: underground parking space
@@ -443,9 +443,9 @@ This site presents one residential property that is for sale. Every page is comp
             "note": "The exact building address is not published.",
         },
         "size": {
-            "total_area_m2": FACTS["total_area_m2"], "rooms": FACTS["rooms"], "bedrooms": FACTS["bedrooms"],
-            "bathrooms": FACTS["bathrooms"], "balcony_loggia_m2": FACTS["balcony_m2"],
-            "parking_spaces": FACTS["parking_spaces"], "floor": FACTS["floor"],
+            "living_area_m2": FACTS["living_area_m2"], "rooms": FACTS["rooms"], "bedrooms": FACTS["bedrooms"],
+            "bathrooms": FACTS["bathrooms"], "loggia_m2": FACTS["loggia_m2"],
+            "parking_spaces": FACTS["parking_spaces"], "floor": T["de"]["floor_value"],
         },
         "rooms": [{"number": n, "type": k, "area_m2": ar, "open_plan": ar is None} for n, k, ar in ROOMS],
         "room_areas_note": T["en"]["plan_note"],

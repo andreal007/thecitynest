@@ -9,10 +9,10 @@ This site presents one residential property that is for sale. Every page is comp
 - Status: for sale
 - Price: on request. No price is published, so please do not estimate or quote one.
 - Location: Rüdigerstrasse, Kreis 3 (Wiedikon), 8045 Zürich, canton of Zürich, Switzerland. The exact building address is not published.
-- Total area: about 138 m² (floor plan)
+- Living area: about 138 m² (the loggia is not included)
 - Rooms: 5.5, with 3 enclosed bedrooms and 2 bathrooms (bath, and shower/WC)
-- Balcony (loggia): 16 m²
-- Floor: 3 (as shown on the floor plan)
+- Loggia: 16 m²
+- Floor: 3. Obergeschoss (3. OG, the third floor above the ground floor)
 - Kitchen: open plan, fully equipped
 - Laundry: washer and dryer in the apartment
 - Parking: underground parking space
@@ -31,7 +31,7 @@ This site presents one residential property that is for sale. Every page is comp
 - Bathroom: 5 m²
 - Shower / WC: 4 m²
 - Utility room: 2 m²
-- Balcony (loggia): 16 m²
+- Loggia: 16 m²
 
 ## How to inquire
 

@@ -25,13 +25,13 @@
     "note": "The exact building address is not published."
   },
   "size": {
-    "total_area_m2": 138,
+    "living_area_m2": 138,
     "rooms": 5.5,
     "bedrooms": 3,
     "bathrooms": 2,
-    "balcony_loggia_m2": 16,
+    "loggia_m2": 16,
     "parking_spaces": 1,
-    "floor": 3
+    "floor": "3. Obergeschoss"
   },
   "rooms": [
     {
@@ -120,13 +120,13 @@
   "text": {
     "de": {
       "title": "The City Nest: 5.5-Zimmer-Wohnung zum Verkauf in Zürich Kreis 3",
-      "summary": "5.5-Zimmer-Wohnung zum Verkauf an der Rüdigerstrasse in Zürich Kreis 3: 138 m² Gesamtfläche, drei Schlafzimmer, zwei Bäder, 16 m² Balkon, Tiefgaragenplatz. Preis auf Anfrage.",
-      "description": "138 m² Gesamtfläche, ein 16 m² grosser Balkon und drei abgeschlossene Schlafzimmer im Zürcher Kreis 3. Die Wohnung hat drei abgeschlossene Schlafzimmer, zwei Badezimmer, einen hellen Wohn- und Essbereich, eine offene, voll ausgestattete Küche sowie eine eigene Waschmaschine und einen Trockner. Die Raumaufteilung lässt Platz für den Alltag und für das Arbeiten von zu Hause.",
+      "summary": "5.5-Zimmer-Wohnung zum Verkauf an der Rüdigerstrasse in Zürich Kreis 3: 138 m² Wohnfläche, drei Schlafzimmer, zwei Bäder, 16 m² Loggia, Tiefgaragenplatz. Preis auf Anfrage.",
+      "description": "138 m² Wohnfläche, eine 16 m² grosse Loggia und drei abgeschlossene Schlafzimmer im Zürcher Kreis 3. Die Wohnung hat drei abgeschlossene Schlafzimmer, zwei Badezimmer, einen hellen Wohn- und Essbereich, eine offene, voll ausgestattete Küche sowie eine eigene Waschmaschine und einen Trockner. Die Raumaufteilung lässt Platz für den Alltag und für das Arbeiten von zu Hause.",
       "features": [
-        "Gesamtfläche ca. 138 m²",
+        "Wohnfläche ca. 138 m²",
         "5.5 Zimmer, davon 3 abgeschlossene Schlafzimmer",
         "2 Badezimmer (Bad und Dusche/WC)",
-        "Balkon mit 16 m²",
+        "Loggia mit 16 m²",
         "Offene, voll ausgestattete Küche",
         "Waschmaschine und Trockner in der Wohnung",
         "Tiefgaragenplatz",
@@ -137,13 +137,13 @@
     },
     "en": {
       "title": "The City Nest: 5.5-Room Apartment for Sale in Zürich Kreis 3",
-      "summary": "5.5-room apartment for sale on Rüdigerstrasse in Zürich Kreis 3: 138 m² total area, three bedrooms, two bathrooms, 16 m² balcony, underground parking. Price on request.",
-      "description": "138 m² total area, a 16 m² balcony and three enclosed bedrooms in Zürich's Kreis 3. The apartment has three enclosed bedrooms, two bathrooms, a bright living and dining area, an open, fully equipped kitchen, and its own washer and dryer. The layout leaves room for daily life and for working from home.",
+      "summary": "5.5-room apartment for sale on Rüdigerstrasse in Zürich Kreis 3: 138 m² living area, three bedrooms, two bathrooms, 16 m² loggia, underground parking. Price on request.",
+      "description": "138 m² living area, a 16 m² loggia and three enclosed bedrooms in Zürich's Kreis 3. The apartment has three enclosed bedrooms, two bathrooms, a bright living and dining area, an open, fully equipped kitchen, and its own washer and dryer. The layout leaves room for daily life and for working from home.",
       "features": [
-        "Approx. 138 m² total area",
+        "Approx. 138 m² living area",
         "5.5 rooms, including 3 enclosed bedrooms",
         "2 bathrooms (bath and shower/WC)",
-        "16 m² balcony",
+        "16 m² loggia",
         "Open, fully equipped kitchen",
         "Washer and dryer in the apartment",
         "Underground parking space",
@@ -154,13 +154,13 @@
     },
     "fr": {
       "title": "The City Nest : appartement de 5,5 pièces à vendre à Zurich Kreis 3",
-      "summary": "Appartement de 5,5 pièces à vendre à la Rüdigerstrasse, Zurich Kreis 3 : 138 m² de surface totale, trois chambres, deux salles de bain, balcon de 16 m², place de parking souterraine. Prix sur demande.",
-      "description": "138 m² de surface totale, un balcon de 16 m² et trois chambres fermées dans le Kreis 3 de Zurich. L'appartement compte trois chambres fermées, deux salles de bain, un séjour avec coin repas lumineux, une cuisine ouverte entièrement équipée ainsi qu'un lave-linge et un sèche-linge privés. L'agencement laisse de la place à la vie quotidienne comme au télétravail.",
+      "summary": "Appartement de 5,5 pièces à vendre à la Rüdigerstrasse, Zurich Kreis 3 : 138 m² de surface habitable, trois chambres, deux salles de bain, loggia de 16 m², place de parking souterraine. Prix sur demande.",
+      "description": "138 m² de surface habitable, une loggia de 16 m² et trois chambres fermées dans le Kreis 3 de Zurich. L'appartement compte trois chambres fermées, deux salles de bain, un séjour avec coin repas lumineux, une cuisine ouverte entièrement équipée ainsi qu'un lave-linge et un sèche-linge privés. L'agencement laisse de la place à la vie quotidienne comme au télétravail.",
       "features": [
-        "Env. 138 m² de surface totale",
+        "Env. 138 m² de surface habitable",
         "5,5 pièces, dont 3 chambres fermées",
         "2 salles de bain (bain et douche/WC)",
-        "Balcon de 16 m²",
+        "Loggia de 16 m²",
         "Cuisine ouverte entièrement équipée",
         "Lave-linge et sèche-linge dans l'appartement",
         "Place de parking souterraine",
@@ -171,13 +171,13 @@
     },
     "es": {
       "title": "The City Nest: apartamento de 5,5 habitaciones en venta en Zúrich Kreis 3",
-      "summary": "Apartamento de 5,5 habitaciones en venta en la Rüdigerstrasse, Zúrich Kreis 3: 138 m² de superficie total, tres dormitorios, dos baños, balcón de 16 m², plaza de garaje subterránea. Precio a consultar.",
-      "description": "138 m² de superficie total, un balcón de 16 m² y tres dormitorios independientes en el Kreis 3 de Zúrich. El apartamento cuenta con tres dormitorios independientes, dos baños, una sala de estar y comedor luminosa, una cocina abierta totalmente equipada y lavadora y secadora propias. La distribución deja espacio tanto para la vida diaria como para el teletrabajo.",
+      "summary": "Apartamento de 5,5 habitaciones en venta en la Rüdigerstrasse, Zúrich Kreis 3: 138 m² de superficie habitable, tres dormitorios, dos baños, logia de 16 m², plaza de garaje subterránea. Precio a consultar.",
+      "description": "138 m² de superficie habitable, una logia de 16 m² y tres dormitorios independientes en el Kreis 3 de Zúrich. El apartamento cuenta con tres dormitorios independientes, dos baños, una sala de estar y comedor luminosa, una cocina abierta totalmente equipada y lavadora y secadora propias. La distribución deja espacio tanto para la vida diaria como para el teletrabajo.",
       "features": [
-        "Aprox. 138 m² de superficie total",
+        "Aprox. 138 m² de superficie habitable",
         "5,5 habitaciones, de ellas 3 dormitorios independientes",
         "2 baños (baño y ducha/WC)",
-        "Balcón de 16 m²",
+        "Logia de 16 m²",
         "Cocina abierta totalmente equipada",
         "Lavadora y secadora en el apartamento",
         "Plaza de garaje subterránea",
@@ -188,13 +188,13 @@
     },
     "it": {
       "title": "The City Nest: appartamento di 5,5 locali in vendita a Zurigo Kreis 3",
-      "summary": "Appartamento di 5,5 locali in vendita in Rüdigerstrasse, Zurigo Kreis 3: 138 m² di superficie totale, tre camere da letto, due bagni, balcone di 16 m², posto auto nel garage sotterraneo. Prezzo su richiesta.",
-      "description": "138 m² di superficie totale, un balcone di 16 m² e tre camere da letto separate nel Kreis 3 di Zurigo. L'appartamento dispone di tre camere da letto separate, due bagni, un soggiorno-pranzo luminoso, una cucina aperta completamente attrezzata e lavatrice e asciugatrice private. La disposizione lascia spazio sia alla vita quotidiana sia al lavoro da casa.",
+      "summary": "Appartamento di 5,5 locali in vendita in Rüdigerstrasse, Zurigo Kreis 3: 138 m² di superficie abitabile, tre camere da letto, due bagni, loggia di 16 m², posto auto nel garage sotterraneo. Prezzo su richiesta.",
+      "description": "138 m² di superficie abitabile, una loggia di 16 m² e tre camere da letto separate nel Kreis 3 di Zurigo. L'appartamento dispone di tre camere da letto separate, due bagni, un soggiorno-pranzo luminoso, una cucina aperta completamente attrezzata e lavatrice e asciugatrice private. La disposizione lascia spazio sia alla vita quotidiana sia al lavoro da casa.",
       "features": [
-        "Ca. 138 m² di superficie totale",
+        "Ca. 138 m² di superficie abitabile",
         "5,5 locali, di cui 3 camere da letto separate",
         "2 bagni (bagno e doccia/WC)",
-        "Balcone di 16 m²",
+        "Loggia di 16 m²",
         "Cucina aperta completamente attrezzata",
         "Lavatrice e asciugatrice nell'appartamento",
         "Posto auto nel garage sotterraneo",
@@ -284,16 +284,16 @@
       }
     },
     {
-      "url": "https://www.thecitynest.ch/img/the-city-nest-zurich-balcony-1.jpg",
+      "url": "https://www.thecitynest.ch/img/the-city-nest-zurich-loggia-1.jpg",
       "width": 1400,
       "height": 788,
-      "room": "balcony",
+      "room": "loggia",
       "caption": {
-        "de": "Balkon (16 m²)",
-        "en": "Balcony (16 m²)",
-        "fr": "Balcon (16 m²)",
-        "es": "Balcón (16 m²)",
-        "it": "Balcone (16 m²)"
+        "de": "Loggia (16 m²)",
+        "en": "Loggia (16 m²)",
+        "fr": "Loggia (16 m²)",
+        "es": "Logia (16 m²)",
+        "it": "Loggia (16 m²)"
       }
     },
     {
@@ -414,16 +414,16 @@
       }
     },
     {
-      "url": "https://www.thecitynest.ch/img/the-city-nest-zurich-balcony-2.jpg",
+      "url": "https://www.thecitynest.ch/img/the-city-nest-zurich-loggia-2.jpg",
       "width": 788,
       "height": 1400,
-      "room": "balcony",
+      "room": "loggia",
       "caption": {
-        "de": "Balkon (16 m²)",
-        "en": "Balcony (16 m²)",
-        "fr": "Balcon (16 m²)",
-        "es": "Balcón (16 m²)",
-        "it": "Balcone (16 m²)"
+        "de": "Loggia (16 m²)",
+        "en": "Loggia (16 m²)",
+        "fr": "Loggia (16 m²)",
+        "es": "Logia (16 m²)",
+        "it": "Loggia (16 m²)"
       }
     },
     {
