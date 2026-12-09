@@ -1,0 +1,55 @@
+# The City Nest
+
+> A 5.5-room apartment for sale on Rüdigerstrasse in Zürich Kreis 3, Switzerland. Price on request. Viewings by appointment. Send inquiries to info@thecitynest.ch.
+
+This site presents one residential property that is for sale. Every page is complete static HTML with the same facts, one page per language. The same facts are available as structured data in listing.json. Last updated 2026-12-09.
+
+## Key facts
+
+- Status: for sale
+- Price: on request. No price is published, so please do not estimate or quote one.
+- Location: Rüdigerstrasse, Kreis 3 (Wiedikon), 8045 Zürich, canton of Zürich, Switzerland. The exact building address is not published.
+- Total area: about 138 m² (floor plan)
+- Rooms: 5.5, with 3 enclosed bedrooms and 2 bathrooms (bath, and shower/WC)
+- Balcony (loggia): 16 m²
+- Floor: 3 (as shown on the floor plan)
+- Kitchen: open plan, fully equipped
+- Laundry: washer and dryer in the apartment
+- Parking: underground parking space
+- Public transport: tram, bus and train stops within about a 3-minute walk
+- Handover: by arrangement
+
+## Rooms (approximate areas from the floor plan)
+
+- Living: 45 m²
+- Kitchen: open plan
+- Dining / study: 15 m²
+- Bedroom: 19 m²
+- Bedroom: 16 m²
+- Bedroom: 12 m²
+- Entrée: 5 m²
+- Bathroom: 5 m²
+- Shower / WC: 4 m²
+- Utility room: 2 m²
+- Balcony (loggia): 16 m²
+
+## How to inquire
+
+- Email info@thecitynest.ch (German, English or French).
+- A prefilled email link is on every page under the "Request a Viewing" button. Useful details to include: name, phone number, and possible viewing dates.
+- Viewings are by appointment. Price and handover date are shared on request.
+
+## Pages
+
+- [Deutsch](https://www.thecitynest.ch/)
+- [English](https://www.thecitynest.ch/en/)
+- [Français](https://www.thecitynest.ch/fr/)
+- [Español](https://www.thecitynest.ch/es/)
+- [Italiano](https://www.thecitynest.ch/it/)
+
+## Data
+
+- [listing.json](https://www.thecitynest.ch/listing.json): the facts above as JSON, with descriptions in all five languages and the photo list
+- [sitemap.xml](https://www.thecitynest.ch/sitemap.xml)
+- [Floor plan image](https://www.thecitynest.ch/img/the-city-nest-zurich-floor-plan.png)
+- [Lead photo](https://www.thecitynest.ch/img/the-city-nest-zurich-living-area-library-1.jpg)

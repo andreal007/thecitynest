@@ -1,0 +1,7 @@
+# The City Nest: every crawler and AI agent is welcome to read this site.
+User-agent: *
+Allow: /
+
+# Plain-text summary for AI agents: https://www.thecitynest.ch/llms.txt
+# Structured listing data: https://www.thecitynest.ch/listing.json
+Sitemap: https://www.thecitynest.ch/sitemap.xml
