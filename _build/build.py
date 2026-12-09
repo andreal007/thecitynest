@@ -330,7 +330,6 @@ def build_page(lang):
   <div class="rent" id="contact">
     <div class="eyebrow">{e(t["sale_eyebrow"])}</div>
     <div class="price">{e(t["price_line"])}</div>
-    <p class="terms">{e(t["sale_terms"])}</p>
     <a class="cta" href="{a(mailto)}">{e(t["cta"])}</a>
     <p class="contact">{e(t["email_label"])}: <a href="mailto:{EMAIL}">{EMAIL}</a></p>
     <p class="avail">{e(t["availability"])}</p>
