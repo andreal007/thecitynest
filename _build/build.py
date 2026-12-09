@@ -411,7 +411,7 @@ This site presents one residential property that is for sale. Every page is comp
 ## How to inquire
 
 - Email {EMAIL} (German, English or French).
-- A prefilled email link is on every page under the "Request a Viewing" button. Useful details to include: name, phone number, and possible viewing dates.
+- A prefilled email link is on every page under the "Request a Viewing" button. After the first email, interested parties receive a short inquiry form to fill out before a viewing is arranged.
 - Viewings are by appointment. Price and handover date are shared on request.
 
 ## Pages
